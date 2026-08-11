@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""Dimensionless FGFR3--CNP combination model used for the YSJ article.
-
-The script intentionally does not translate normalised treatment intensity into
-clinical dose or predict height.  It produces pathway-level, hypothesis-
-generating results only.
-"""
-
 from __future__ import annotations
 
 import json
